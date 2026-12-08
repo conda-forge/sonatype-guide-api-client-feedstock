@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.202611.0"
+  version: "1.202612.0"
   python_check_max: "3.14"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/sonatype-guide-api-client/sonatype_guide_api_client-${{ version }}.tar.gz
-  sha256: 53a9974fe19b7f550e4683030c3d3fc22a087390f74c6a40931c29d279a10965
+  sha256: 1e74b2a8d60959b4702fed3ecc8124ae6f3ecbc44638b9273b74214742baec7c
 
 build:
   number: 0
